@@ -1,9 +1,6 @@
 > [!NOTE]
 > This page lists the design principles summarized by https://deepwiki.com/search/what-are-the-design-principles_aa6206f7-8f38-41df-b4a3-268776b3766d which I (@justinchuby) find reasonable.
 
-# Core Design Principles
-The ONNX IR project follows several key design principles that are evident throughout the codebase:
-
 ## 1. Full ONNX Specification Support with Flexibility
 The system supports all valid ONNX models and even a subset of invalid models to enable loading and fixing them README.md:31 . This principle ensures comprehensive compatibility while providing tools for model repair.
 
