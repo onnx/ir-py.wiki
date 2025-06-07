@@ -28,3 +28,7 @@ Allow imports at the module toplevel only, unless (1) it is too expensive to loa
 ## Tests
 
 `onnxscript/tests` contains integration tests. Module unit tests should be created **next to the module source** with the name `<module name>_test.py`. This makes them easy to discover and obvious when unit tests are missing.
+
+## Reference
+
+- [The flax philosophy](https://flax-linen.readthedocs.io/en/latest/philosophy.html#the-flax-philosophy)
