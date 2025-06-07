@@ -28,7 +28,7 @@ The classes provide Pythonic APIs that still map intuitively to ONNX protobuf co
 ## 8. Performance-Oriented Graph Manipulation
 The system emphasizes performant graph manipulation and serialization/deserialization to protobuf README.md:35 , enabling efficient model transformations and analysis passes.
 
-## 8. Opset agnostic
+## 9. Opset Agnostic Representation
 
 (This is not created by AI but by @justinchuby)
 Design the representation without knowledge of a particular opset or operator (except for rare and selective cases, like `Constant`). Treat the default opset and custom opsets similarly.
