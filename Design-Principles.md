@@ -28,5 +28,10 @@ The classes provide Pythonic APIs that still map intuitively to ONNX protobuf co
 ## 8. Performance-Oriented Graph Manipulation
 The system emphasizes performant graph manipulation and serialization/deserialization to protobuf README.md:35 , enabling efficient model transformations and analysis passes.
 
+## 8. Opset agnostic
+
+(This is not created by AI but by @justinchuby)
+Design the representation without knowledge of a particular opset or operator (except for rare and selective cases, like `Constant`). Treat the default opset and custom opsets similarly.
+
 ## Notes
 The design principles are implemented through a layered architecture with clear separation between the public API layer, core IR layer, type system, infrastructure components, and serialization layer. The metadata system supports both serializable properties and transient analysis data, enabling flexible annotation of IR entities for various use cases.
