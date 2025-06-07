@@ -1,6 +1,9 @@
 > [!NOTE]
 > This page lists the design principles summarized by AI (https://deepwiki.com/search/what-are-the-design-principles_aa6206f7-8f38-41df-b4a3-268776b3766d) which I (@justinchuby) find reasonable.
 
+> [!NOTE]
+> When designing and implementing features, [The Flax philosophy](https://flax-linen.readthedocs.io/en/latest/philosophy.html#the-flax-philosophy) is also a good resource and food for thought.
+
 ## 1. Full ONNX Specification Support with Flexibility
 The system supports all valid ONNX models and even a subset of invalid models to enable loading and fixing them README.md:31 . This principle ensures comprehensive compatibility while providing tools for model repair.
 
