@@ -29,6 +29,10 @@ Allow imports at the module toplevel only, unless (1) it is too expensive to loa
 
 `onnxscript/tests` contains integration tests. Module unit tests should be created **next to the module source** with the name `<module name>_test.py`. This makes them easy to discover and obvious when unit tests are missing.
 
+## Documentation
+
+For important API changes (behavior change, new methods, modules etc.), document the change with [Sphinx directives](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#describing-changes-between-versions) `.. versionadded::`, `.. versionchanged::`, `.. deprecated:: ` and `.. versionremoved::` to keep a history for users.
+
 ## Reference
 
 - [The flax philosophy](https://flax-linen.readthedocs.io/en/latest/philosophy.html#the-flax-philosophy)
