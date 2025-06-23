@@ -31,7 +31,7 @@ Allow imports at the module toplevel only, unless (1) it is too expensive to loa
 
 ## Documentation
 
-For important API changes (behavior change, new methods, modules etc.), document the change with [Sphinx directives](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#describing-changes-between-versions) `.. versionadded::`, `.. versionchanged::`, `.. deprecated:: ` and `.. versionremoved::` to keep a history for users.
+For important API changes (behavior change, new methods, modules etc.), document the change with [Sphinx directives](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#describing-changes-between-versions) `.. versionadded::`, `.. versionchanged::`, `.. deprecated:: ` and `.. versionremoved::` to keep a history for users. Example: https://github.com/onnx/ir-py/pull/105
 
 ## Reference
 
