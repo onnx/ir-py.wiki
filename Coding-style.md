@@ -1,3 +1,7 @@
+## Style Guide
+
+We adopted the [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html) for this project.
+
 ## Imports
 
 ### 1. Avoid relative imports
