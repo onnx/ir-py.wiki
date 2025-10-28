@@ -1,0 +1,2 @@
+1. Draft a new release with https://github.com/onnx/ir-py/releases/new. When published, the wheel will be automatically built and uploaded to PyPI. onnx-sig-archinfra members can approve releases.
+2. Bump the version at https://github.com/onnx/ir-py/blob/main/src/onnx_ir/__init__.py (`__version__`).
